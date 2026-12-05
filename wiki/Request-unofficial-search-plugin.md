@@ -23,6 +23,7 @@ Please keep the list sorted alphabetically by the `Site` column.
 
 | Site | In progress? | Plugin repository (Author) | Notes |
 | ---- | :----------: | :------------------------: | ----- |
+| 1337x.to | NO | N/A | It's back! Have not seen it in current lists |
 | [1tamilmv.com](https://1tamilmv.com) | NO | N/A | fast uploads & good quality indian movies/tv shows, no login required, [rss-feed](https://1tamilmv.com/index.php?/discover/all.xml/) |
 | 720pier.ru | NO | N/A | Sport-focused. Fast with new uploads. Requires login |
 | [anidex.info](https://github.com/nindogo/qbtSearchScripts/raw/master/anidex.py) | DONE | [Ni Ndogo](https://github.com/nindogo) | |
